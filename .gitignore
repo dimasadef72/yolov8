@@ -11,10 +11,6 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Output files
-result.jpg
-runs/
-
 # IDE files
 .vscode/
 .idea/
